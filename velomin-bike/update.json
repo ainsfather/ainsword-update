@@ -1,17 +1,17 @@
 {
  "app": "com.jym.bike",
- "versionName": "0.3.2",
- "versionCode": 8,
+ "versionName": "0.4.0",
+ "versionCode": 9,
  "date": "2026-12-05",
  "notes": [
-  "거리 목표 버튼을 트라이애슬론·듀애슬론 대회 자전거 구간으로 바꿈 (10 km ~ 아이언맨 180.2 km)",
-  "홈에 '점검할 것' 목록 — 실제 자전거로 확인할 것들 (설정에서 숨길 수 있음)"
+  "경주·연습 4가지: 고스트 레이스(지난 내 기록과), 페이서(정한 속도와), 스프린트 챌린지(3·2·1 진동), 케이던스 드릴(목표 rpm)",
+  "운동 요약에 경주·스프린트·드릴 결과, 기록 목록에 운동 종류 표시, 점검 목록에 M3 항목"
  ],
- "file": "Velomin-0.3.2.awu",
- "size": 11103015,
- "sha256": "9192253990b522fb6794410eb7deacdfb0038e65873437caf2ef75be6cf7c1bc",
- "apkSize": 11102983,
- "apkSha256": "0c9c38b0a33816ebb9214741619c17b658fbb43cbd6ecbc79e9cbb9997dcf2ca",
+ "file": "Velomin-0.4.0.awu",
+ "size": 11142975,
+ "sha256": "73c26956e160a36633be686a858cbcd0aa8a22806a4dfcca14eeff6ea31c1cb2",
+ "apkSize": 11142943,
+ "apkSha256": "1dcf8efbb30836362d6dcbe39da8f4fedea8380974fcfaee52aeaf456298b735",
  "enc": "aes-256-gcm-v1",
- "publishedAt": "2026-12-05T13:02:12Z"
+ "publishedAt": "2026-12-05T13:20:50Z"
 }
