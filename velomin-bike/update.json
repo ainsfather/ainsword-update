@@ -1,17 +1,17 @@
 {
  "app": "com.jym.bike",
- "versionName": "0.5.0",
- "versionCode": 10,
+ "versionName": "0.6.0",
+ "versionCode": 11,
  "date": "2026-12-05",
  "notes": [
-  "새 '도전' 탭: 오늘의 도전, 주간 목표와 연속 달성 주, 내 최고 기록(파워 5초~20분·거리별 시간), 배지",
-  "운동이 끝나면 새 최고 기록을 알려 줌, 내 최고 기록에서 바로 고스트 레이스"
+  "게임: 리듬 레인(레인 = 저항, 휠로 옮기며 맞추기·유지·질주, 별 0~3), 추격전(점점 빨라지는 추격자, 버틴 시간)",
+  "도전 탭에 누적 여정(제주환상자전거길 234 km · 국토종주 633 km · 지구 한 바퀴), 배지·오늘의 도전 추가"
  ],
- "file": "Velomin-0.5.0.awu",
- "size": 11159215,
- "sha256": "84a50eeb8e146fc04da53fbcc93adc001039c16e271662664c510b64deb2fa17",
- "apkSize": 11159183,
- "apkSha256": "9acedcaa2c9592ed2bd21db85bc8eff88f7bda05cfcb9145bd49e4ced634c270",
+ "file": "Velomin-0.6.0.awu",
+ "size": 11186419,
+ "sha256": "06798b858821fdcc63c161c76dfbe17d441307ba8f62cb923bd81ce447b97dfa",
+ "apkSize": 11186387,
+ "apkSha256": "f9db0edbaa023bd22776bbc9d50802831d975d297b8c06c0b093e2dd49d1b72e",
  "enc": "aes-256-gcm-v1",
- "publishedAt": "2026-12-05T13:29:16Z"
+ "publishedAt": "2026-12-05T13:43:05Z"
 }
