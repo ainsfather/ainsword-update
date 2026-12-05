@@ -1,17 +1,17 @@
 {
  "app": "com.jym.bike",
- "versionName": "0.7.0",
- "versionCode": 12,
+ "versionName": "0.7.1",
+ "versionCode": 13,
  "date": "2026-12-05",
  "notes": [
-  "경사 코스: 고도 그림이 있는 가상 코스 3개, 경사에 따라 자전거 저항이 바뀜(SIM, 경사 세기 25~100%)",
-  "작은 창(영상 볼 때, 설정에서 켬) · ZWO 워크아웃 파일 가져오기"
+  "휴대폰 뒤로 버튼이 앱 안에서 '← 뒤로'와 같게 동작 (열린 창 닫기 → 앞 화면), 홈에서는 두 번 눌러야 앱이 닫힘",
+  "운동을 끝낸 요약에서 뒤로 → 홈으로"
  ],
- "file": "Velomin-0.7.0.awu",
- "size": 11212287,
- "sha256": "694393488d938eac4b191cc0d90902dda7a91d5966c2c81e776244ca26c47963",
- "apkSize": 11212255,
- "apkSha256": "beb4e3507fe3da1a1da3419f9324449100dfc879dbf30b253d2f6dfa997289c7",
+ "file": "Velomin-0.7.1.awu",
+ "size": 11214955,
+ "sha256": "0c9ee79d4952fc06454b4968166cc8dfc9063d141454c3599b16080595c64154",
+ "apkSize": 11214923,
+ "apkSha256": "b77731f870a89a83104a37e73cce85648ef875f3e69549be30974c37f595141f",
  "enc": "aes-256-gcm-v1",
- "publishedAt": "2026-12-05T13:54:49Z"
+ "publishedAt": "2026-12-05T14:56:11Z"
 }
