@@ -1,17 +1,16 @@
 {
  "app": "com.jym.bike",
- "versionName": "0.2.2",
- "versionCode": 4,
+ "versionName": "0.2.3",
+ "versionCode": 5,
  "date": "2026-12-05",
  "notes": [
-  "저항: 앱 −/+는 25.5까지 — 25.5보다 높을 때 앱으로 내리면 뚝 떨어지던 문제 고침. 그 위는 휠로 바꿔 주세요",
-  "주행 화면: 화면 높이에 맞춰 숫자와 그래프를 키워 아래 빈칸을 없앰. 저항 줄과 버튼을 크게"
+  "주행 화면: 앱의 저항 −/+ 버튼을 뺌 — 저항은 자전거 휠로 바꾸고 앱은 읽기만 해요"
  ],
- "file": "Velomin-0.2.2.awu",
- "size": 10994047,
- "sha256": "0f51e394817e1936e74dfb01a1768271d639204eaca3b343d1e110eef83f9262",
- "apkSize": 10994015,
- "apkSha256": "245b1d20925422365c14acdedeed240ce6877a5f4cf50c04ece1207c208f9f95",
+ "file": "Velomin-0.2.3.awu",
+ "size": 10993003,
+ "sha256": "7a447400f0d2f95de2a5c9d79813b30af4a8e6d1a293c84dee4463b320447013",
+ "apkSize": 10992971,
+ "apkSha256": "39a93b517ad32d1420056d5a0aa7308663fee61e856d0df38617719f3fdd32d3",
  "enc": "aes-256-gcm-v1",
- "publishedAt": "2026-12-05T09:31:33Z"
+ "publishedAt": "2026-12-05T11:27:10Z"
 }
