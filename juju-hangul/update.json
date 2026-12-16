@@ -1,17 +1,17 @@
 {
  "app": "com.jym.jujuhangul",
- "versionName": "1.0.1",
- "versionCode": 5,
- "date": "2026-12-12",
+ "versionName": "1.0.2",
+ "versionCode": 6,
+ "date": "2026-12-16",
  "notes": [
-  "앱 안 업데이트 시험용 버전이에요 (기능은 1.0.0과 같아요)",
-  "공부 기록·별사탕·시청권·단서·쿠폰·설정은 그대로 남아요"
+  "모음 젤리 안내 목소리에 ‘어떤 쿠키일까?’가 섞여 나오던 것을 고쳤어요",
+  "자음 쿠키 안내 목소리가 ‘잘 들어 봐요’만 나오던 것을 고쳤어요"
  ],
- "file": "JujuHangul-1.0.1.awu",
- "size": 3214814,
- "sha256": "aa82856aaf6c638111a4cd6a8a52c179a3295e405490c56cf34cc15189542153",
- "apkSize": 3214782,
- "apkSha256": "5fe55a86296ce113c150ca422bfd010762eebc2de665266836f614f9304c159b",
+ "file": "JujuHangul-1.0.2.awu",
+ "size": 3214390,
+ "sha256": "de484c4df54d1864e0cde07b32d11c7bdb7e3f85b073703a88015dc1e83fb53b",
+ "apkSize": 3214358,
+ "apkSha256": "9462110c6685ff4eac4c647b4de323594a8a28d239353c34dd4c6e92ec4a036c",
  "enc": "aes-256-gcm-v1",
- "publishedAt": "2026-12-12T12:18:22Z"
+ "publishedAt": "2026-12-16T11:34:04Z"
 }
