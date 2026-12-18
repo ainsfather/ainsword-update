@@ -1,17 +1,17 @@
 {
  "app": "com.jym.jujuhangul",
- "versionName": "1.0.2",
- "versionCode": 6,
- "date": "2026-12-16",
+ "versionName": "1.0.3",
+ "versionCode": 7,
+ "date": "2026-12-18",
  "notes": [
-  "모음 젤리 안내 목소리에 ‘어떤 쿠키일까?’가 섞여 나오던 것을 고쳤어요",
-  "자음 쿠키 안내 목소리가 ‘잘 들어 봐요’만 나오던 것을 고쳤어요"
+  "자음 쿠키·모음 젤리·쌍둥이 마카롱 듣고 고르기에서 ‘어떤 ○○일까? 잘 들어 봐요.’는 첫 문제에서만 말해요",
+  "둘째 문제부터는 소리만 두 번 들려줘서 더 빨리 풀 수 있어요"
  ],
- "file": "JujuHangul-1.0.2.awu",
- "size": 3214390,
- "sha256": "de484c4df54d1864e0cde07b32d11c7bdb7e3f85b073703a88015dc1e83fb53b",
- "apkSize": 3214358,
- "apkSha256": "9462110c6685ff4eac4c647b4de323594a8a28d239353c34dd4c6e92ec4a036c",
+ "file": "JujuHangul-1.0.3.awu",
+ "size": 3214718,
+ "sha256": "051435541649391241ebb0dfa220a15c8c629937cb480c8e83cd76460ebf115a",
+ "apkSize": 3214686,
+ "apkSha256": "262542247482011d72d98c6aa84ffe228c179b1e8adcf0b7b63037c134fc62a5",
  "enc": "aes-256-gcm-v1",
- "publishedAt": "2026-12-16T11:34:04Z"
+ "publishedAt": "2026-12-18T01:30:08Z"
 }
